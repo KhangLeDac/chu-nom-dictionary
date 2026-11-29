@@ -31,3 +31,9 @@ __pycache__/
 Thumbs.db
 .vscode/
 .idea/
+
+# Installed agent skills (reinstall via skills-lock.json; symlinks use absolute paths)
+.agents/
+/skills/
+/data/skills/
+.claude/skills/design-taste-frontend
