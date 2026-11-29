@@ -34,5 +34,10 @@
         ]
       }
     ]
+  },
+  "enabledPlugins": {
+    "caveman@anthropic-plugin-directory": true,
+    "claude-memory@anthropic-plugin-directory": true,
+    "ponytail@ponytail": true
   }
 }
