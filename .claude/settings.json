@@ -38,6 +38,7 @@
   "enabledPlugins": {
     "caveman@anthropic-plugin-directory": true,
     "claude-memory@anthropic-plugin-directory": true,
-    "ponytail@ponytail": true
+    "ponytail@ponytail": true,
+    "superpowers@anthropic-plugin-directory": true
   }
 }
