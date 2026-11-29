@@ -39,6 +39,8 @@
     "caveman@anthropic-plugin-directory": true,
     "claude-memory@anthropic-plugin-directory": true,
     "ponytail@ponytail": true,
-    "superpowers@anthropic-plugin-directory": true
+    "superpowers@anthropic-plugin-directory": true,
+    "playwright@anthropic-plugin-directory": true,
+    "github@anthropic-plugin-directory": true
   }
 }
