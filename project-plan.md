@@ -35,7 +35,7 @@ Build a modern web app that converts Vietnamese words and sentences into **Chữ
 ## 2. Tech Stack & Architecture (VS Code + Claude)
 * **Framework:** Next.js (App Router) with TypeScript
 * **Styling:** Tailwind CSS
-* **AI backend:** Next.js API route (`/api/analyze`) using the **Anthropic API** (`claude-sonnet-5-5`) with *structured outputs / tool use* to guarantee valid JSON responses.
+* **AI backend:** Next.js API route (`/api/analyze`) using the **Anthropic API** (`claude-sonnet-4-5`) with *structured outputs / tool use* to guarantee valid JSON responses.
 * **Font support (critical!):** Include web fonts such as `Nom Na Tong` or `BabelStone Han` (plus `Noto Serif SC / TC / JP`) so that rare Nôm characters from the Unicode blocks *CJK Unified Ideographs Extension B–F* (e.g. 𠊛, 𢞅, 𣈜, 𧹤) are not rendered as empty boxes (`□`).
 
 ---
