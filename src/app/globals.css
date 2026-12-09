@@ -24,3 +24,10 @@ body {
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
 }
+
+/* Hán-Nôm text. Ext B–F needs one of the listed fonts installed or self-hosted
+   (Nom Na Tong, BabelStone Han); otherwise those glyphs show as □. */
+.font-han-nom {
+  font-family: "Nom Na Tong", "BabelStone Han", var(--font-noto-serif-tc), "Noto Serif TC",
+    "Noto Serif SC", "SimSun-ExtB", "MingLiU-ExtB", "Hanazono Mincho", serif;
+}
