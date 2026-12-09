@@ -37,3 +37,6 @@ Thumbs.db
 /skills/
 /data/skills/
 .claude/skills/design-taste-frontend
+!.env.local.example
+*.tsbuildinfo
+/coverage
